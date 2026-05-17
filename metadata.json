@@ -1,0 +1,6 @@
+{
+  "name": "Haydar Son V1",
+  "description": "Professional AI-powered content generation for creators and influencers. Generate viral scripts, hooks, and ideas for TikTok, Reels, and Shorts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
